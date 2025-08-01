@@ -1,22 +1,22 @@
 // 1 (while)
 
-let a = 25;
-while (a >= 0) {
+let a = 0;
+while (a <= 25) {
     console.log(a);
-    a--;
+    a++;
 }
 
 // 1 (do..while)
 
-let b = 25;
+let b = 0;
 do {
     console.log(b);
-    b--;
-} while (b >= 0 );
+    b++;
+} while (b <= 25 );
 
 // 1 (for)
 
-for (let c = 25; c >= 0; c--) {
+for (let c = 0; c <= 25; c++) {
     console.log(c);
 }
 
